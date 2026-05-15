@@ -1,0 +1,13 @@
+/* /layouts hosts a Microsoft-style app shell that owns the whole viewport.
+   Break out of the parent app/layout.tsx maxWidth:1040 container AND zero out
+   its top/bottom padding so the shell sits flush to the browser edges. */
+.layouts-full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+  margin-top: -16px;
+  margin-bottom: -48px;
+  padding: 0;
+  box-sizing: border-box;
+}
